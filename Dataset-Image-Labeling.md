@@ -1,6 +1,6 @@
 # Image Classification Label Practices
 
-## **List of Labels**
+## > **List of Labels**
 
 * Lens_Obstruction_1
 * Lens_Obstruction_2
