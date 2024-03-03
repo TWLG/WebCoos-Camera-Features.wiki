@@ -117,11 +117,26 @@ Wave-length white capping
 Closely grouped collections of whitecaps
 Light Wave Soap
 
-1. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/f6ded8a6-2ecf-4e4f-b5f5-28b118af9156)
-111. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/07469654-a690-4767-a257-939daffdc40c)
-12. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/fcae4ec4-00e8-45b3-b156-5c2c671b4e6e)
-122. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/57afc472-d5b8-4df0-b92b-2e928a222fd9)
-1. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/ee0c7b32-8a51-492a-9171-ee30994d257e)
-1. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/73eca3e2-aac9-4de5-a9e0-432276c8aac5)
+> ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/f6ded8a6-2ecf-4e4f-b5f5-28b118af9156)
+> ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/07469654-a690-4767-a257-939daffdc40c)
+> ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/fcae4ec4-00e8-45b3-b156-5c2c671b4e6e)
+> ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/57afc472-d5b8-4df0-b92b-2e928a222fd9)
+> ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/ee0c7b32-8a51-492a-9171-ee30994d257e)
+> ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/73eca3e2-aac9-4de5-a9e0-432276c8aac5)
+
+#### Level 4 - Intense
+Very long/thick and frequent wave white capping 
+Big Waves
+Wave Soap 
+
+1. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/c7812c17-526b-4667-865f-e00f00e58d22)
+1. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/07df8f48-879d-407c-b30f-5d9b226ef5ed)
+1. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/660e0946-2b66-43a4-98f6-dfa66f264b27)
+1. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/4e9d8700-a487-40f5-a773-2f03623e3c8b)
+1. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/b65300f1-1ccd-4709-ada1-5d329df18fca)
+1. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/eff977cf-9675-4a3c-8949-1812a776196a)
+1. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/f9e59847-12e7-496b-b8ee-42e1ef461c1f)
+1. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/a3201f83-5fab-4548-8e64-4c0a0c1655a7)
+
 
 </details>
