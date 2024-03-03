@@ -98,8 +98,8 @@ Camera errors are included here
 > [!TIP]
 >In cases like this, the reflection on the right is much more destructive to the camera quality (visible in enlarged image). Should be relatively sensitive when labeling for light levels on these areas with cases like this.
 
-|||
 | This and below is Low | Above this amount is High |
+| --- | --- |
 |![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/bf245d8d-5d65-4e38-a717-60de2bfd0e94)|![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/d9fc2814-d78c-4927-8f26-f517c282ff61)|
 
 #### Light_Reflection_High
