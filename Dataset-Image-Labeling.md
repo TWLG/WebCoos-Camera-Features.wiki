@@ -95,6 +95,7 @@ Label sea conditions when an acceptable amount of water is visible, preferably a
 ###  **Sea_Roughness_1-5** 
 <details>
 <summary>Show Summary</summary>
+
 #### Level 1 - Clear
 For the accuracy of the model and to reduce false flags, incredibly light white capping is fine
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/3c6d16d3-1082-4cdc-86cf-1e4352c9449f)
