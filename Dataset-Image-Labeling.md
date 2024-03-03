@@ -127,8 +127,13 @@ For the accuracy of the model and to reduce false flags, incredibly light white 
 <details>
 <summary>Show Summary</summary>
 
-Distinct wave seperation and/or white capping
-Don't label for only Waves without white capping
+| Label Requirement Conditions | White capping |  | Use Label |
+| --- | --- | --- | --- |
+| Visible? | ✅ | ❌ |  | ❌ |
+| Visible? | ✅ | ✅ |  | ✅ |
+
+* Distinct wave seperation and/or white capping
+* Don't label for only waves without white capping
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/87366e8b-4658-4fec-bfbe-c87422668d77)
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/fb39ab52-2149-4343-bab4-c5f951a0b0a3)
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/ada3d4a0-b323-4996-a55c-5dc554781c0c)
