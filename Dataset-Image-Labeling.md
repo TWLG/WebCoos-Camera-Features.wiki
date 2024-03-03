@@ -1,6 +1,6 @@
 # Image Classification Label Practices
 
-> ## **List of Labels**
+## **List of Labels**
 
 * Lens_Obstruction_1
 * Lens_Obstruction_2
@@ -16,6 +16,7 @@
 * Sea_Roughness_5
 
 ***
+>
 ###  **Lens_Obstruction_1-3**
 Whenever obscurities are found blocking vision of the camera or likewise on the lens. 
 
