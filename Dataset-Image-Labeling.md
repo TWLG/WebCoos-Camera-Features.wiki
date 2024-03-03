@@ -101,8 +101,8 @@ Label sea conditions when an acceptable amount of water is visible, preferably w
 
 #### Level 1 - Clear
 
-> [!NOTE]
->For the accuracy of the model and to reduce false flags, incredibly light white capping is fine
+> [!IMPORTANT]
+>For the accuracy of models and to reduce false flags, incredibly light white capping should be labeled as this
 
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/3c6d16d3-1082-4cdc-86cf-1e4352c9449f)
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/8ab758dd-aa70-418b-8fdb-791d641dc7b4)
@@ -124,9 +124,9 @@ Label sea conditions when an acceptable amount of water is visible, preferably w
 #### Level 3 - Rough
 
 > [!NOTE]
->Wave-length white capping
-Closely grouped collections of whitecaps
-Light Wave Soap
+>* Wave-length white capping
+* Closely grouped collections of whitecaps
+* Light Wave Soap
 
 | | |
 | --- | --- |
@@ -137,9 +137,9 @@ Light Wave Soap
 #### Level 4 - Intense
 
 > [!NOTE]
->Very long/thick and frequent wave white capping 
-Big Waves
-Wave Soap 
+>* Very long/thick and frequent wave white capping 
+* Big Waves
+* Wave Soap 
 
 | | |
 | --- | --- |
