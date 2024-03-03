@@ -64,12 +64,29 @@ Moderate blur but borders on groupings of white should be still achievable and r
 ###  **Fog**
 
 #### Fog_Low
-
-
 > [!NOTE]
 >Horizon Line Obscured/Light fog over water
 
+> [!TIP]
+><details>
+> <summary>Low VS High</summary>
+> 
+> | This and below is Low | This and above is High |
+> | --- | --- |
+> |![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/1185180a-48da-4e51-8ffa-3813d933b58a)|![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/3996f5fa-8cea-4b86-9ed2-07b9f009f24e)|
+
+></details>
+
+
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/306a4727-96c4-4c89-9351-3b51f49b4b14)
+
+![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/af7eee7a-d75b-4be8-ac70-1f498084aae2)
+![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/0db1b269-0131-475c-bc78-bce103982d74)
+
+
+![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/1185180a-48da-4e51-8ffa-3813d933b58a)
+
+![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/3996f5fa-8cea-4b86-9ed2-07b9f009f24e)
 
 #### Fog_High
 
