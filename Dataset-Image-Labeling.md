@@ -78,8 +78,7 @@ Fog high appears frequently in very rough weather conditions, and is also mostly
 
 ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/3c8a084e-1736-4026-9ac5-1d2508262e28)
 ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/d9fc2814-d78c-4927-8f26-f517c282ff61)
-![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/11857edd-4cbd-4d74-91a8-18c2293f48b3)
-![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/77b6e7bd-4a2a-4ac8-af00-75d784e29a5b)
+![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/bf245d8d-5d65-4e38-a717-60de2bfd0e94)
 
 #### Light_Reflection_High
 
