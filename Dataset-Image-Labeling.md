@@ -79,7 +79,7 @@ Camera errors are included here
 > [!TIP]
 ><details>
 > <summary>Low VS High</summary>
-> Clarity for deciding between the two:
+> 
 > | This and below is Low | This and above is High |
 > | --- | --- |
 > |![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/c79805b5-caa2-42c2-9a84-7ae0fd53731f)|![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/05d08622-e8b6-438e-9000-7088da6caac1)|
