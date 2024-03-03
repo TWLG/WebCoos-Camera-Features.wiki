@@ -46,15 +46,22 @@ Moderate blur but borders on groupings of white should be still achievable and r
 
 > [!NOTE]
 >Should also be labeled as heavy fog when applicable. 
-Camera errors are included here
 
-| Bad | Very bad | Camera Error |
-| --- | --- | --- |
-| ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/259ea9fe-c504-48d1-ae34-d0ece1e64f0c) | ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/4a574abc-c6cf-4995-bc15-3d4de8f5d5d0) | ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/c58bac5b-605a-4fab-beb6-a92556942b50) |
+| Bad | Very bad | 
+| --- | --- |
+| ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/259ea9fe-c504-48d1-ae34-d0ece1e64f0c) | ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/4a574abc-c6cf-4995-bc15-3d4de8f5d5d0) |
 
 ### Visibility_Restricted
 > [!NOTE]
-> Unable to determine accurate results. Can share and is similar to data with [Lens_Obstruction_3](https://github.com/TWLG/WebCoos-Camera-Features/wiki/Dataset-Image-Labeling#level-3-intensecomplete-obstruction-of-vision)
+> Camera errors are included here
+> Is used if unable to determine accurate results. 
+>Can share and is similar to data with [Lens_Obstruction_3](https://github.com/TWLG/WebCoos-Camera-Features/wiki/Dataset-Image-Labeling#level-3-intensecomplete-obstruction-of-vision)
+
+| Can't See | Can't See | Camera Error | 
+| --- | --- | --- |
+| ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/4a574abc-c6cf-4995-bc15-3d4de8f5d5d0) | 
+![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/ea7a47ca-fdf8-482f-8558-00bc9357a6ce)
+| ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/c58bac5b-605a-4fab-beb6-a92556942b50) |
 
 ###  **Fog**
 
