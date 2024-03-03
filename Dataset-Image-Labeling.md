@@ -51,6 +51,10 @@ Camera errors are included here
 | --- | --- | --- |
 | ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/259ea9fe-c504-48d1-ae34-d0ece1e64f0c) | ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/4a574abc-c6cf-4995-bc15-3d4de8f5d5d0) | ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/c58bac5b-605a-4fab-beb6-a92556942b50) |
 
+### Visibility_Restricted
+> [!NOTE]
+> Unable to determine accurate results. Similar/Blending data with Lens_Obstruction_3
+
 ###  **Fog**
 
 #### Fog_Low
