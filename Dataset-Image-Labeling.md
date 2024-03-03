@@ -92,7 +92,7 @@ Label sea conditions when an acceptable amount of water is visible, preferably a
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/4a6d64eb-c8c1-4958-b734-9a015a9448f0)
 </details>
 
-###  **Sea_Roughness_1-5** 
+###  **Sea_Roughness_1-4** 
 OPEN IMAGES IN NEW TAB FOR BEST RESULTS
 <details>
 <summary>Show Summary</summary>
