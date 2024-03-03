@@ -10,6 +10,7 @@
 * [Lens_Obstruction_1](https://github.com/TWLG/WebCoos-Camera-Features/wiki/Dataset-Image-Labeling#level-1---dropletssmudgesblur-lightly-obstructing-vision)
 * [Lens_Obstruction_2](https://github.com/TWLG/WebCoos-Camera-Features/wiki/Dataset-Image-Labeling#level-2----excessive-waterblur-obstructing-vision)
 * [Lens_Obstruction_3](https://github.com/TWLG/WebCoos-Camera-Features/wiki/Dataset-Image-Labeling#level-3-intensecomplete-obstruction-of-vision)
+* [Visibility_Restricted](https://github.com/TWLG/WebCoos-Camera-Features/wiki/Dataset-Image-Labeling#visibility_restricted)
 * [Fog_Low](https://github.com/TWLG/WebCoos-Camera-Features/wiki/Dataset-Image-Labeling#fog_low)
 * [Fog_High](https://github.com/TWLG/WebCoos-Camera-Features/wiki/Dataset-Image-Labeling#fog_low)
 * [Light_Reflection_Low](https://github.com/TWLG/WebCoos-Camera-Features/wiki/Dataset-Image-Labeling#light_reflection_low)
@@ -53,7 +54,7 @@ Camera errors are included here
 
 ### Visibility_Restricted
 > [!NOTE]
-> Unable to determine accurate results. Similar/Blending data with Lens_Obstruction_3
+> Unable to determine accurate results. Can share and is similar to data with [Lens_Obstruction_3](https://github.com/TWLG/WebCoos-Camera-Features/wiki/Dataset-Image-Labeling#level-3-intensecomplete-obstruction-of-vision)
 
 ###  **Fog**
 
