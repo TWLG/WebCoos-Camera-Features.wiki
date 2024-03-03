@@ -70,7 +70,7 @@ Fog high appears frequently in very rough weather conditions, and is also mostly
 
 #### Light_Reflection_Low
 When water reflection levels cover <= 1/3 of the screen usually on the sides. 
->In cases like this, the reflection on the right is much more volatile to the camera quality. Therefore a lower thresh hold for detecting light >reflection is necessary
+>In cases like this, the reflection on the right is much more volatile to the camera quality. Therefore is more sensitive when labeling for light levels.
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/bf245d8d-5d65-4e38-a717-60de2bfd0e94)
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/d9fc2814-d78c-4927-8f26-f517c282ff61)
 >Minimum for left
@@ -80,5 +80,12 @@ When water reflection levels cover <= 1/3 of the screen usually on the sides.
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/c531483c-9187-4c37-baf5-1f6ace191c0f)
 
 #### Light_Reflection_High
+> In situations like this don't even bother labeling sea conditions (seriously don't).
+>![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/0465bd54-6e45-4442-84c3-d8db64a4ef39)
+> Label sea conditions when an acceptable amount of water is visible, preferably around known common areas of action
+>![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/604202d5-e39c-4087-ae90-fb666688bf74)
+>![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/db145c90-9f7c-4d37-b466-cf3ad48136a3)
+>![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/4a6d64eb-c8c1-4958-b734-9a015a9448f0)
+>![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/691e93ee-37da-4481-8591-ad5b9918e11c)
 
 </details>
