@@ -13,7 +13,6 @@
 * Sea_Roughness_2
 * Sea_Roughness_3
 * Sea_Roughness_4
-* Sea_Roughness_5
 
 ***
 ###  **Lens_Obstruction_1-3** 
