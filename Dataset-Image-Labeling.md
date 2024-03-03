@@ -20,10 +20,12 @@
 ###  **Lens_Obstruction_1-3** 
 
 #### Level 1 - Droplets/smudges/blur lightly obstructing vision
+
+> [!NOTE]
+> Vision slightly impeded (water characteristics such as a clear outline on white water should be still visible)
 <details>
 <summary>Show Summary</summary>
 
-a
 > [!NOTE]
 > Vision slightly impeded (water characteristics such as a clear outline on white water should be still visible)
 
