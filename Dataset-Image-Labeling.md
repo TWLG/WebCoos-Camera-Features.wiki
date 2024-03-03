@@ -21,8 +21,8 @@ Whenever obscurities are found blocking vision of the camera or likewise on the 
 #### Level 1 - Droplets/smudges/blur lightly obstructing vision
 <details>
 <summary>Show Summary</summary>
+
 > Vision slightly impeded (water characteristics such as a clear outline on white water still visible)
->
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/1251d880-d3e1-4551-a856-017362623613)
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/2bd70588-ecba-4d60-8f93-989639fcf9ca)
 </details>
@@ -30,6 +30,7 @@ Whenever obscurities are found blocking vision of the camera or likewise on the 
 #### Level 2  - Excessive Water/blur obstructing vision
 <details>
 <summary>Show Summary</summary>
+
 > Portions of visible water is obstructed or difficult to analyze
 > Water characteristics such as a clear outline on white water noticeably blurred but outlines on groupings of white is still achievable
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/552fb813-06aa-49df-a9e4-69a487148e18)
@@ -40,6 +41,7 @@ Whenever obscurities are found blocking vision of the camera or likewise on the 
 #### Level 3 Intense/Complete obstruction of vision
 <details>
 <summary>Show Summary</summary>
+
 > Most cases should also be labeled as heavy fog when applicable. 
 > Camera Errors
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/259ea9fe-c504-48d1-ae34-d0ece1e64f0c)
@@ -54,6 +56,7 @@ Whenever obscurities are found blocking vision of the camera or likewise on the 
 #### Fog_Low
 <details>
 <summary>Show Summary</summary>
+
 >Horizon Line Obscured/Light fog over water
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/306a4727-96c4-4c89-9351-3b51f49b4b14)
 </details>
@@ -61,6 +64,7 @@ Whenever obscurities are found blocking vision of the camera or likewise on the 
 #### Fog_High
 <details>
 <summary>Show Summary</summary>
+
 Fog high appears frequently in very rough weather conditions, and is also mostly visible when the webcam lens is heavily obstructed. Because of the difficulty in detecting the difference between fog directly obstructing the lens and moisture obstructing the lens, there are frequent cases of Lens Obstruction levels 2 and 3 also being tagged with heavy fog.
 
 | Fog_High | Fog_High + Obstructed Lens |
@@ -74,6 +78,7 @@ Fog high appears frequently in very rough weather conditions, and is also mostly
 #### Light_Reflection_Low
 <details>
 <summary>Show Summary</summary>
+
 When water reflection levels cover <= 1/3 of the screen usually on the sides. 
 
 In cases like this, the reflection on the right is much more volatile to the camera quality. Therefore is more sensitive when labeling for light levels.
@@ -91,6 +96,7 @@ Average
 #### Light_Reflection_High
 <details>
 <summary>Show Summary</summary>
+
 In situations like this don't even bother labeling sea conditions (seriously don't).
 Label sea conditions when an acceptable amount of water is visible, preferably around known common areas of action.
 
@@ -108,6 +114,7 @@ OPEN IMAGES IN NEW TAB FOR BEST RESULTS
 #### Level 1 - Clear
 <details>
 <summary>Show Summary</summary>
+
 For the accuracy of the model and to reduce false flags, incredibly light white capping is fine
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/3c6d16d3-1082-4cdc-86cf-1e4352c9449f)
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/8ab758dd-aa70-418b-8fdb-791d641dc7b4)
@@ -117,6 +124,7 @@ For the accuracy of the model and to reduce false flags, incredibly light white 
 #### Level 2 - Choppy
 <details>
 <summary>Show Summary</summary>
+
 Distinct wave seperation and/or white capping
 Don't label for only Waves without white capping
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/87366e8b-4658-4fec-bfbe-c87422668d77)
@@ -128,6 +136,7 @@ Don't label for only Waves without white capping
 #### Level 3 - Rough
 <details>
 <summary>Show Summary</summary>
+
 Wave-length white capping
 Closely grouped collections of whitecaps
 Light Wave Soap
@@ -143,6 +152,7 @@ Light Wave Soap
 #### Level 4 - Intense
 <details>
 <summary>Show Summary</summary>
+
 Very long/thick and frequent wave white capping 
 Big Waves
 Wave Soap 
