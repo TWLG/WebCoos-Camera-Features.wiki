@@ -16,9 +16,10 @@
 * Sea_Roughness_5
 
 ***
-<details>###  **Lens_Obstruction_1-3**
-<summary>Lens_Obstruction_1-3</summary>
-###  **Lens_Obstruction_1-3**
+###  **Lens_Obstruction_1-3**  
+<details>
+<summary>Show</summary>
+
 Whenever obscurities are found blocking vision of the camera or likewise on the lens. 
 
 **Examples**
