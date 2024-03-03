@@ -32,6 +32,7 @@ Whenever obscurities are found blocking vision of the camera or likewise on the 
 
 
 * Level 2  - Excessive Water/blur obstructing vision
+> Water characteristics such as a clear outline on white water noticeably blurred but the making out the outline on groupings of white is still achievable
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/29a00d95-41c7-4c0b-87d4-9d5697a6c1d0)
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/411a851a-a252-48f0-a8f0-0ea4979af3a2)
 
