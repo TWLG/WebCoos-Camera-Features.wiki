@@ -76,11 +76,11 @@ Camera errors are included here
 | ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/7faa0aca-0540-411d-9007-ae90dc83e138) | ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/137bddc1-69ce-4db5-853c-72978437db6e) |
 
 ### Light Reflection
-
-<details>
+> [!TIP]
+><details>
 <summary>Low VS High</summary>
 
-| Low | High |
+| This and below is Low | This and above is High |
 | --- | --- |
 |![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/c79805b5-caa2-42c2-9a84-7ae0fd53731f)|![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/05d08622-e8b6-438e-9000-7088da6caac1)|
 
