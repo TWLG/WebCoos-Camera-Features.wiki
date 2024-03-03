@@ -158,7 +158,7 @@ Very long/thick and frequent wave white capping
 Big Waves
 Wave Soap 
 
-| | |
+
 | --- | --- |
 | ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/c7812c17-526b-4667-865f-e00f00e58d22) | ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/07df8f48-879d-407c-b30f-5d9b226ef5ed) |
 | ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/660e0946-2b66-43a4-98f6-dfa66f264b27) | ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/4e9d8700-a487-40f5-a773-2f03623e3c8b) |
