@@ -1,4 +1,5 @@
 # Image Classification Labels
+**OPEN IMAGES IN NEW TAB FOR BEST RESULTS/ORIGINAL PHOTO**
 
 ## **List of Labels**
 
@@ -32,7 +33,7 @@ Whenever obscurities are found blocking vision of the camera or likewise on the 
 <summary>Show Summary</summary>
 
 > Portions of visible water is obstructed or difficult to analyze
-> Water characteristics such as a clear outline on white water noticeably blurred but outlines on groupings of white is still achievable
+> Moderate blur but outlines on groupings of white is still achievable and recognizable.
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/552fb813-06aa-49df-a9e4-69a487148e18)
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/411a851a-a252-48f0-a8f0-0ea4979af3a2)
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/62a288a8-7249-42a8-a24b-4e65584991f6)
@@ -111,7 +112,6 @@ Label sea conditions when an acceptable amount of water is visible, preferably a
 </details>
 
 ###  **Sea_Roughness_1-4** 
-OPEN IMAGES IN NEW TAB FOR BEST RESULTS
 
 #### Level 1 - Clear
 <details>
