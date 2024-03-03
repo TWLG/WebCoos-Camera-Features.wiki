@@ -93,6 +93,13 @@ Average
 <summary>Show Summary</summary>
 In situations like this don't even bother labeling sea conditions (seriously don't).
 Label sea conditions when an acceptable amount of water is visible, preferably around known common areas of action.
+
+| Label  Sea conditions ✅ | Label Sea conditions ❌ |
+| --- | --- |
+| ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/0465bd54-6e45-4442-84c3-d8db64a4ef39) | ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/604202d5-e39c-4087-ae90-fb666688bf74) |
+| ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/691e93ee-37da-4481-8591-ad5b9918e11c) | Show file differences that **haven't been** staged |
+
+
 >Don't label sea conditions
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/0465bd54-6e45-4442-84c3-d8db64a4ef39)
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/691e93ee-37da-4481-8591-ad5b9918e11c)
