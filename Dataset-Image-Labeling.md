@@ -95,13 +95,15 @@ Label sea conditions when an acceptable amount of water is visible, preferably w
 | --- | --- |
 | ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/604202d5-e39c-4087-ae90-fb666688bf74) | ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/0465bd54-6e45-4442-84c3-d8db64a4ef39) |
 | ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/db145c90-9f7c-4d37-b466-cf3ad48136a3) | ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/691e93ee-37da-4481-8591-ad5b9918e11c) |
-| >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/4a6d64eb-c8c1-4958-b734-9a015a9448f0) | Empty |
+| ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/4a6d64eb-c8c1-4958-b734-9a015a9448f0) | ` |
 
 ###  **Sea_Roughness_1-4** 
 
 #### Level 1 - Clear
 
-For the accuracy of the model and to reduce false flags, incredibly light white capping is fine
+> [!NOTE]
+>For the accuracy of the model and to reduce false flags, incredibly light white capping is fine
+
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/3c6d16d3-1082-4cdc-86cf-1e4352c9449f)
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/8ab758dd-aa70-418b-8fdb-791d641dc7b4)
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/1d923494-6f64-4fd5-9314-79b619a84a7c)
@@ -121,7 +123,8 @@ For the accuracy of the model and to reduce false flags, incredibly light white 
 
 #### Level 3 - Rough
 
-Wave-length white capping
+> [!NOTE]
+>Wave-length white capping
 Closely grouped collections of whitecaps
 Light Wave Soap
 
@@ -133,7 +136,8 @@ Light Wave Soap
 
 #### Level 4 - Intense
 
-Very long/thick and frequent wave white capping 
+> [!NOTE]
+>Very long/thick and frequent wave white capping 
 Big Waves
 Wave Soap 
 
