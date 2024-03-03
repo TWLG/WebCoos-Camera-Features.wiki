@@ -57,8 +57,8 @@ Whenever obscurities are found blocking vision of the camera or likewise on the 
 
 #### Fog_High
 Fog high appears frequently in very rough weather conditions, and is also mostly visible when the webcam lens is heavily obstructed. Because of the difficulty in detecting the difference between fog directly obstructing the lens and moisture obstructing the lens, there are frequent cases of Lens Obstruction levels 2 and 3 also being tagged with heavy fog.
->![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/7faa0aca-0540-411d-9007-ae90dc83e138)
 
+>![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/7faa0aca-0540-411d-9007-ae90dc83e138)
 >Fog + Obstructed Lens (Often seen in more extreme cases). If it is clear that fog is covering the water it should be labeled as high fog.
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/137bddc1-69ce-4db5-853c-72978437db6e)
 </details>
@@ -85,6 +85,7 @@ Average
 In situations like this don't even bother labeling sea conditions (seriously don't).
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/0465bd54-6e45-4442-84c3-d8db64a4ef39)
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/691e93ee-37da-4481-8591-ad5b9918e11c)
+
 Label sea conditions when an acceptable amount of water is visible, preferably around known common areas of action
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/604202d5-e39c-4087-ae90-fb666688bf74)
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/db145c90-9f7c-4d37-b466-cf3ad48136a3)
