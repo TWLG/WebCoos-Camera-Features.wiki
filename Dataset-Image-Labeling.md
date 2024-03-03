@@ -31,11 +31,8 @@ Whenever obscurities are found blocking vision of the camera or likewise on the 
 > Portions of visible water is obstructed or difficult to analyze
 > Water characteristics such as a clear outline on white water noticeably blurred but outlines on groupings of white is still achievable
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/552fb813-06aa-49df-a9e4-69a487148e18)
-> ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/29a00d95-41c7-4c0b-87d4-9d5697a6c1d0)
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/411a851a-a252-48f0-a8f0-0ea4979af3a2)
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/62a288a8-7249-42a8-a24b-4e65584991f6)
-
-
 
 #### Level 3 Intense/Complete obstruction of vision
 > Most cases should also be labeled as heavy fog when applicable. 
@@ -44,6 +41,8 @@ Whenever obscurities are found blocking vision of the camera or likewise on the 
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/4a574abc-c6cf-4995-bc15-3d4de8f5d5d0)
 >![masonboro_inlet-2024-02-21-212437Z](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/a9b842c4-a550-4020-aaab-00f6a5ea7b56
 </details>
+
+
 
 ###  **Fog**
 <details>
@@ -60,6 +59,8 @@ Fog high appears frequently in very rough weather conditions, and is also mostly
 >Fog + Obstructed Lens (Often seen in more extreme cases). If it is clear that fog is covering the water it should be labeled as high fog.
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/137bddc1-69ce-4db5-853c-72978437db6e)
 </details>
+
+
 
 ### Light Reflection
 <details>
@@ -81,10 +82,12 @@ Average
 
 #### Light_Reflection_High
 In situations like this don't even bother labeling sea conditions (seriously don't).
+Label sea conditions when an acceptable amount of water is visible, preferably around known common areas of action.
+>Don't label sea conditions
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/0465bd54-6e45-4442-84c3-d8db64a4ef39)
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/691e93ee-37da-4481-8591-ad5b9918e11c)
 
-Label sea conditions when an acceptable amount of water is visible, preferably around known common areas of action
+>Label sea conditions
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/604202d5-e39c-4087-ae90-fb666688bf74)
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/db145c90-9f7c-4d37-b466-cf3ad48136a3)
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/4a6d64eb-c8c1-4958-b734-9a015a9448f0)
@@ -119,11 +122,11 @@ Light Wave Soap
 111. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/07469654-a690-4767-a257-939daffdc40c)
 12. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/fcae4ec4-00e8-45b3-b156-5c2c671b4e6e)
 122. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/57afc472-d5b8-4df0-b92b-2e928a222fd9)
-1222. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/5647475d-950c-4cbf-b969-9b048e6485c6)
+..
 121. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/32a129e7-250d-480b-8261-53bc139b23bd)
 1. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/ae758bf5-5bde-499b-aa75-0414c0f65de6)
 1. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/ee0c7b32-8a51-492a-9171-ee30994d257e)
-1. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/c13281c3-43ca-4628-9144-c807248b2717)
+
 1. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/73eca3e2-aac9-4de5-a9e0-432276c8aac5)
 1. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/8fd8bca0-8061-4c3c-ba94-224ed723775f)
 
