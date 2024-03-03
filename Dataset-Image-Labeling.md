@@ -24,8 +24,7 @@ Fog high appears frequently in very rough weather conditions, and is also mostly
 * Fog
 ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/7faa0aca-0540-411d-9007-ae90dc83e138)
 
-* Fog + Obstructed Lens
-![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/37126ed9-5c9f-4959-bc44-51586b822a8a)
+* Fog + Obstructed Lens (Often seen in more extreme cases)
 ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/137bddc1-69ce-4db5-853c-72978437db6e)
 
 
