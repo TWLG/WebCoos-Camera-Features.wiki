@@ -69,15 +69,15 @@ Fog high appears frequently in very rough weather conditions, and is also mostly
 <summary>Show Summary</summary>
 
 #### Light_Reflection_Low
+>In cases like this, the reflection on the right is much more volatile to the camera quality. Therefore a lower thresh hold for detecting light >reflection is necessary
+>![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/bf245d8d-5d65-4e38-a717-60de2bfd0e94)
+>![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/d9fc2814-d78c-4927-8f26-f517c282ff61)
 >
-![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/13aa1ff9-d465-4464-bc52-ea6783bf13d8)
->
-![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/a499f1d4-f7c4-4a7d-9a3a-e3c8e8ecd763)
+>![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/13aa1ff9-d465-4464-bc52-ea6783bf13d8)
+>![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/a499f1d4-f7c4-4a7d-9a3a-e3c8e8ecd763)
 
 ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/c531483c-9187-4c37-baf5-1f6ace191c0f)
 
-![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/bf245d8d-5d65-4e38-a717-60de2bfd0e94)
-![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/d9fc2814-d78c-4927-8f26-f517c282ff61)
 #### Light_Reflection_High
 
 </details>
