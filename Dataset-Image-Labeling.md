@@ -22,6 +22,7 @@
 #### Level 1 - Droplets/smudges/blur lightly obstructing vision
 <details>
 <summary>Show Summary</summary>
+
 > [!NOTE]
 > Vision slightly impeded (water characteristics such as a clear outline on white water should be still visible)
 
@@ -32,6 +33,7 @@
 #### Level 2  - Excessive Water/blur obstructing vision
 <details>
 <summary>Show Summary</summary>
+
 > [!NOTE]
 > Portions of visible water is obstructed or difficult to analyze
 > Moderate blur but borders on groupings of white should be still achievable and recognizable.
