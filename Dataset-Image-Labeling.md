@@ -45,7 +45,7 @@ Whenever obscurities are found blocking vision of the camera or likewise on the 
 > Camera Errors
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/259ea9fe-c504-48d1-ae34-d0ece1e64f0c)
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/4a574abc-c6cf-4995-bc15-3d4de8f5d5d0)
-
+>![masonboro_inlet-2024-02-21-212437Z](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/a9b842c4-a550-4020-aaab-00f6a5ea7b56
 
 
 ###  **Fog_High**
