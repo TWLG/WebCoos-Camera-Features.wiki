@@ -127,10 +127,11 @@ For the accuracy of the model and to reduce false flags, incredibly light white 
 <details>
 <summary>Show Summary</summary>
 
-| Label Requirement Conditions | Distinct wave seperation | White capping | &nbsp; | Use Label |
+
+| Label Requirement Conditions | Distinct wave seperation | White capping | a | Use Label |
 | --- | --- | --- | --- |
-| Visible? | ✅ | ❌ | &nbsp; | ❌ |
-| Visible? | ✅ | ✅ | &nbsp; | ✅ |
+| Visible? | ✅ | ❌ | a | ❌ |
+| Visible? | ✅ | ✅ | a | ✅ |
 
 * Distinct wave seperation and/or white capping
 * Don't label for only waves without white capping
