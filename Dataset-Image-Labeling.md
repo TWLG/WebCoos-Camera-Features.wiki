@@ -16,7 +16,7 @@
 * Sea_Roughness_5
 
 ***
-
+<details>
 ###  **Lens_Obstruction_1-3**
 Whenever obscurities are found blocking vision of the camera or likewise on the lens. 
 
@@ -29,7 +29,7 @@ Whenever obscurities are found blocking vision of the camera or likewise on the 
 >
 > Upper limit extreme case of impeded vision for this level
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/552fb813-06aa-49df-a9e4-69a487148e18)
-
+<details>
 
 #### Level 2  - Excessive Water/blur obstructing vision
 > Portions of visible water is obstructed or difficult to analyze
