@@ -21,7 +21,7 @@
 Whenever obscurities are found blocking vision of the camera or likewise on the lens. 
 
 **Examples**
-* Level 1 - Droplets/smudges/blur lightly obstructing vision
+#### Level 1 - Droplets/smudges/blur lightly obstructing vision
 > Vision slightly impeded (water characteristics such as a clear outline on white water still visible)
 >
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/1251d880-d3e1-4551-a856-017362623613)
@@ -40,7 +40,13 @@ Whenever obscurities are found blocking vision of the camera or likewise on the 
 
 
 
-* Level 3
+#### Level 3
+> Incredibly heavy or complete obstruction of vision
+> Most cases should also be labeled as heavy fog when applicable. 
+>![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/259ea9fe-c504-48d1-ae34-d0ece1e64f0c)
+>![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/4a574abc-c6cf-4995-bc15-3d4de8f5d5d0)
+
+
 
 ###  **Fog_High**
 Fog high appears frequently in very rough weather conditions, and is also mostly visible when the webcam lens is heavily obstructed. Because of the difficulty in detecting the difference between fog directly obstructing the lens and moisture obstructing the lens, there are frequent cases of Lens Obstruction levels 2 and 3 also being tagged with heavy fog.
