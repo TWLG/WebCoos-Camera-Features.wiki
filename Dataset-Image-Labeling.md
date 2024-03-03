@@ -1,6 +1,8 @@
 # Image Classification Labels
 > [!TIP]
 > **OPEN IMAGES IN NEW TAB FOR BEST RESULTS/ORIGINAL PHOTO**
+> [!CAUTION]
+> CRITICAL PARTS OF THE IMAGES ARE NOT VISIBLE WITHOUT OPENING ORIGINAL
 
 ## **List of Labels**
 
@@ -138,8 +140,8 @@ Label sea conditions when an acceptable amount of water is visible, preferably w
 
 > [!NOTE]
 >* Very long/thick and frequent wave white capping 
-* Big Waves
-* Wave Soap 
+> * Big Waves
+> * Wave Soap 
 
 | | |
 | --- | --- |
