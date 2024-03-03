@@ -23,6 +23,7 @@
 <details>
 <summary>Show Summary</summary>
 
+a
 > [!NOTE]
 > Vision slightly impeded (water characteristics such as a clear outline on white water should be still visible)
 
