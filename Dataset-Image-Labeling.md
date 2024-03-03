@@ -1,4 +1,4 @@
-# Image Classification Label Practices
+# Image Classification Labels
 
 ## **List of Labels**
 
@@ -20,23 +20,23 @@
 ###  **Lens_Obstruction_1-3**
 Whenever obscurities are found blocking vision of the camera or likewise on the lens. 
 
-> **Examples**
-> * Level 1 - Droplets/smudges/blur lightly obstructing vision
+**Examples**
+* Level 1 - Droplets/smudges/blur lightly obstructing vision
 > Vision slightly impeded (water characteristics such as a clear outline on white water still visible)
-
+>
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/1251d880-d3e1-4551-a856-017362623613)
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/2bd70588-ecba-4d60-8f93-989639fcf9ca)
-
+>
 > Upper limit extreme case of impeded vision for this level
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/552fb813-06aa-49df-a9e4-69a487148e18)
 
 
-> * Level 2  - Excessive Water/blur obstructing vision
+* Level 2  - Excessive Water/blur obstructing vision
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/29a00d95-41c7-4c0b-87d4-9d5697a6c1d0)
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/411a851a-a252-48f0-a8f0-0ea4979af3a2)
 
 
-> * Level 3
+* Level 3
 
 ###  **Fog_High**
 Fog high appears frequently in very rough weather conditions, and is also mostly visible when the webcam lens is heavily obstructed. Because of the difficulty in detecting the difference between fog directly obstructing the lens and moisture obstructing the lens, there are frequent cases of Lens Obstruction levels 2 and 3 also being tagged with heavy fog.
