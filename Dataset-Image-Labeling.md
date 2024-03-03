@@ -20,7 +20,6 @@
 Whenever obscurities are found blocking vision of the camera or likewise on the lens.  
 <details>
 <summary>Show Summary</summary>
-Whenever obscurities are found blocking vision of the camera or likewise on the lens. 
 
 #### Level 1 - Droplets/smudges/blur lightly obstructing vision
 > Vision slightly impeded (water characteristics such as a clear outline on white water still visible)
