@@ -93,9 +93,10 @@ Label sea conditions when an acceptable amount of water is visible, preferably a
 </details>
 
 ###  **Sea_Roughness_1-5** 
+OPEN IMAGES IN NEW TAB FOR BEST RESULTS
 <details>
 <summary>Show Summary</summary>
-OPEN IMAGES IN NEW TAB FOR BEST RESULTS
+
 #### Level 1 - Clear
 For the accuracy of the model and to reduce false flags, incredibly light white capping is fine
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/3c6d16d3-1082-4cdc-86cf-1e4352c9449f)
@@ -103,7 +104,6 @@ For the accuracy of the model and to reduce false flags, incredibly light white 
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/1d923494-6f64-4fd5-9314-79b619a84a7c)
 
 #### Level 2 - Choppy
-OPEN IMAGES IN NEW TAB FOR BEST RESULTS
 Distinct wave seperation and/or white capping
 Don't label for only Waves without white capping
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/87366e8b-4658-4fec-bfbe-c87422668d77)
