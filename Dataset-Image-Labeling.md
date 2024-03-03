@@ -90,5 +90,42 @@ Label sea conditions when an acceptable amount of water is visible, preferably a
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/604202d5-e39c-4087-ae90-fb666688bf74)
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/db145c90-9f7c-4d37-b466-cf3ad48136a3)
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/4a6d64eb-c8c1-4958-b734-9a015a9448f0)
+</details>
+
+###  **Sea_Roughness_1-5** 
+<details>
+<summary>Show Summary</summary>
+#### Level 1 - Clear
+For the accuracy of the model and to reduce false flags, incredibly light white capping is fine
+>![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/3c6d16d3-1082-4cdc-86cf-1e4352c9449f)
+>![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/62ccd92b-aa60-45cb-978d-033af82472e2)
+>![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/8ab758dd-aa70-418b-8fdb-791d641dc7b4)
+>![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/1d923494-6f64-4fd5-9314-79b619a84a7c)
+
+#### Level 2 - Choppy
+Distinct wave seperation and/or white capping
+Don't label for only Waves without white capping
+> ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/87366e8b-4658-4fec-bfbe-c87422668d77)
+> ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/fb39ab52-2149-4343-bab4-c5f951a0b0a3)
+> ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/ada3d4a0-b323-4996-a55c-5dc554781c0c)
+> ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/330263d5-1245-41a0-9281-19e02ebe0bff)
+
+#### Level 3 - Rough
+Wave-length white capping
+Closely grouped collections of whitecaps
+Light Wave Soap
+
+1. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/f6ded8a6-2ecf-4e4f-b5f5-28b118af9156)
+11. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/d1dbe57e-6157-4a35-bd13-aa6c25aa2169)
+111. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/07469654-a690-4767-a257-939daffdc40c)
+12. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/fcae4ec4-00e8-45b3-b156-5c2c671b4e6e)
+122. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/57afc472-d5b8-4df0-b92b-2e928a222fd9)
+1222. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/5647475d-950c-4cbf-b969-9b048e6485c6)
+121. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/32a129e7-250d-480b-8261-53bc139b23bd)
+![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/ae758bf5-5bde-499b-aa75-0414c0f65de6)
+![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/ee0c7b32-8a51-492a-9171-ee30994d257e)
+![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/c13281c3-43ca-4628-9144-c807248b2717)
+![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/73eca3e2-aac9-4de5-a9e0-432276c8aac5)
+![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/8fd8bca0-8061-4c3c-ba94-224ed723775f)
 
 </details>
