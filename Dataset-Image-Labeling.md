@@ -44,7 +44,8 @@ Whenever obscurities are found blocking vision of the camera or likewise on the 
 
 Most cases should also be labeled as heavy fog when applicable. 
 Camera errors are included here
-
+| Command | Description | Description |
+| --- | --- | --- |
 | ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/259ea9fe-c504-48d1-ae34-d0ece1e64f0c) | ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/4a574abc-c6cf-4995-bc15-3d4de8f5d5d0) | ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/c58bac5b-605a-4fab-beb6-a92556942b50) |
 
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/259ea9fe-c504-48d1-ae34-d0ece1e64f0c)
