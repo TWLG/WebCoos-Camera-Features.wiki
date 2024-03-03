@@ -60,8 +60,26 @@ Whenever obscurities are found blocking vision of the camera or likewise on the 
 Fog high appears frequently in very rough weather conditions, and is also mostly visible when the webcam lens is heavily obstructed. Because of the difficulty in detecting the difference between fog directly obstructing the lens and moisture obstructing the lens, there are frequent cases of Lens Obstruction levels 2 and 3 also being tagged with heavy fog.
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/7faa0aca-0540-411d-9007-ae90dc83e138)
 
->* Fog + Obstructed Lens (Often seen in more extreme cases). If it is clear that fog is covering the water it should be labeled as high fog.
+>Fog + Obstructed Lens (Often seen in more extreme cases). If it is clear that fog is covering the water it should be labeled as high fog.
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/137bddc1-69ce-4db5-853c-72978437db6e)
 </details>
 
+### Light Reflection
+<details>
+<summary>Show Summary</summary>
 
+#### Light_Reflection_Low
+>
+![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/13aa1ff9-d465-4464-bc52-ea6783bf13d8)
+>
+![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/a499f1d4-f7c4-4a7d-9a3a-e3c8e8ecd763)
+![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/3c8a084e-1736-4026-9ac5-1d2508262e28)
+
+![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/c531483c-9187-4c37-baf5-1f6ace191c0f)
+![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/d9fc2814-d78c-4927-8f26-f517c282ff61)
+![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/11857edd-4cbd-4d74-91a8-18c2293f48b3)
+![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/77b6e7bd-4a2a-4ac8-af00-75d784e29a5b)
+
+#### Light_Reflection_High
+
+</details>
