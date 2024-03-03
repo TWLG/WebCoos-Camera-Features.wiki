@@ -24,12 +24,8 @@
 > [!NOTE]
 > Vision slightly impeded (water characteristics such as a clear outline on white water should be still visible)
 
-> [!NOTE]
-> Vision slightly impeded (water characteristics such as a clear outline on white water should be still visible)
-
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/1251d880-d3e1-4551-a856-017362623613)
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/2bd70588-ecba-4d60-8f93-989639fcf9ca)
-
 
 #### Level 2  - Excessive Water/blur obstructing vision
 
