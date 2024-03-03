@@ -118,16 +118,10 @@ Closely grouped collections of whitecaps
 Light Wave Soap
 
 1. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/f6ded8a6-2ecf-4e4f-b5f5-28b118af9156)
-11. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/d1dbe57e-6157-4a35-bd13-aa6c25aa2169)
 111. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/07469654-a690-4767-a257-939daffdc40c)
 12. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/fcae4ec4-00e8-45b3-b156-5c2c671b4e6e)
 122. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/57afc472-d5b8-4df0-b92b-2e928a222fd9)
-..
-121. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/32a129e7-250d-480b-8261-53bc139b23bd)
-1. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/ae758bf5-5bde-499b-aa75-0414c0f65de6)
 1. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/ee0c7b32-8a51-492a-9171-ee30994d257e)
-
 1. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/73eca3e2-aac9-4de5-a9e0-432276c8aac5)
-1. ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/8fd8bca0-8061-4c3c-ba94-224ed723775f)
 
 </details>
