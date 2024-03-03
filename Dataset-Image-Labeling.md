@@ -26,13 +26,11 @@ Whenever obscurities are found blocking vision of the camera or likewise on the 
 >
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/1251d880-d3e1-4551-a856-017362623613)
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/2bd70588-ecba-4d60-8f93-989639fcf9ca)
->
-> Upper limit extreme case of impeded vision for this level
-> ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/552fb813-06aa-49df-a9e4-69a487148e18)
 
 #### Level 2  - Excessive Water/blur obstructing vision
 > Portions of visible water is obstructed or difficult to analyze
 > Water characteristics such as a clear outline on white water noticeably blurred but outlines on groupings of white is still achievable
+> ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/552fb813-06aa-49df-a9e4-69a487148e18)
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/29a00d95-41c7-4c0b-87d4-9d5697a6c1d0)
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/411a851a-a252-48f0-a8f0-0ea4979af3a2)
 > ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/62a288a8-7249-42a8-a24b-4e65584991f6)
