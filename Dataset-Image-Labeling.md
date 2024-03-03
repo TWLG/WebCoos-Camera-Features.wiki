@@ -24,7 +24,7 @@ Whenever obscurities are found blocking vision of the camera or likewise on the 
 
 ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/122cb305-8dca-47a7-bc35-956739f322b9)
 ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/110674cc-a22b-48e8-aca4-82c118647202)
-Extreme Case
+Extreme Case of impeded vision for this level
 ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/552fb813-06aa-49df-a9e4-69a487148e18)
 
 
