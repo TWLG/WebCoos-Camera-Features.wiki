@@ -2,17 +2,17 @@
 
 ## **List of Labels**
 
-* Lens_Obstruction_1
-* Lens_Obstruction_2
-* Lens_Obstruction_3
-* Fog_High
-* Fog_Low
-* Light_Reflection_High
-* Light_Reflection_Low
-* Sea_Roughness_1
-* Sea_Roughness_2
-* Sea_Roughness_3
-* Sea_Roughness_4
+* [Lens_Obstruction_1](https://github.com/TWLG/WebCoos-Camera-Features/wiki/Dataset-Image-Labeling#level-1---dropletssmudgesblur-lightly-obstructing-vision)
+* [Lens_Obstruction_2](https://github.com/TWLG/WebCoos-Camera-Features/wiki/Dataset-Image-Labeling#level-2----excessive-waterblur-obstructing-vision)
+* [Lens_Obstruction_3](https://github.com/TWLG/WebCoos-Camera-Features/wiki/Dataset-Image-Labeling#level-3-intensecomplete-obstruction-of-vision)
+* [Fog_Low](https://github.com/TWLG/WebCoos-Camera-Features/wiki/Dataset-Image-Labeling#fog_low)
+* [Fog_High](https://github.com/TWLG/WebCoos-Camera-Features/wiki/Dataset-Image-Labeling#fog_low)
+* [Light_Reflection_Low](https://github.com/TWLG/WebCoos-Camera-Features/wiki/Dataset-Image-Labeling#light_reflection_low)
+* [Light_Reflection_High](https://github.com/TWLG/WebCoos-Camera-Features/wiki/Dataset-Image-Labeling#light_reflection_high)
+* [Sea_Roughness_1](https://github.com/TWLG/WebCoos-Camera-Features/wiki/Dataset-Image-Labeling#level-1---clear)
+* [Sea_Roughness_2](https://github.com/TWLG/WebCoos-Camera-Features/wiki/Dataset-Image-Labeling#level-2---choppy)
+* [Sea_Roughness_3](https://github.com/TWLG/WebCoos-Camera-Features/wiki/Dataset-Image-Labeling#level-3---rough)
+* [Sea_Roughness_4](https://github.com/TWLG/WebCoos-Camera-Features/wiki/Dataset-Image-Labeling#level-4---intense)
 
 ***
 ###  **Lens_Obstruction_1-3** 
