@@ -74,13 +74,15 @@ Camera errors are included here
 > [!NOTE]
 > For when water reflection levels cover <= 1/3 of the screen. Most cases will appear on the sides. 
 
-In cases like this, the reflection on the right is much more destructive to the camera quality. Should be relatively sensitive when labeling for light levels on this side and cases like this.
->![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/bf245d8d-5d65-4e38-a717-60de2bfd0e94)
->![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/d9fc2814-d78c-4927-8f26-f517c282ff61)
-
 |||
 | --- | --- |
 |![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/13aa1ff9-d465-4464-bc52-ea6783bf13d8)|![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/c531483c-9187-4c37-baf5-1f6ace191c0f)|
+
+> [!TIP]
+>In cases like this, the reflection on the right is much more destructive to the camera quality. Should be relatively sensitive when labeling for light levels on this side and cases like this.
+|||
+| --- | --- |
+|![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/bf245d8d-5d65-4e38-a717-60de2bfd0e94)|![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/d9fc2814-d78c-4927-8f26-f517c282ff61)|
 
 #### Light_Reflection_High
 
