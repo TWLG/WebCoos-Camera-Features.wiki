@@ -20,10 +20,11 @@
 Whenever obscurities are found blocking vision of the camera or likewise on the lens. 
 
 **Examples**
-* Level 1 - Droplets/smudges on camera or vision slightly impeded (water characteristics still visible)
+* Level 1 - Droplets/smudges/blur on camera or vision slightly impeded (water characteristics such as a clear outline on white water still visible)
 
-![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/122cb305-8dca-47a7-bc35-956739f322b9)
-![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/110674cc-a22b-48e8-aca4-82c118647202)
+![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/1251d880-d3e1-4551-a856-017362623613)
+![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/2bd70588-ecba-4d60-8f93-989639fcf9ca)
+
 Extreme Case of impeded vision for this level
 ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/552fb813-06aa-49df-a9e4-69a487148e18)
 
