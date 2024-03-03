@@ -17,7 +17,8 @@
 
 ***
 <details>
-###  **Lens_Obstruction_1-3**
+<summary>###  **Lens_Obstruction_1-3**</summary>
+
 Whenever obscurities are found blocking vision of the camera or likewise on the lens. 
 
 **Examples**
