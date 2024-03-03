@@ -79,6 +79,7 @@ Camera errors are included here
 
 <details>
 <summary>Low VS High</summary>
+
 | Low | High |
 | --- | --- |
 |![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/13aa1ff9-d465-4464-bc52-ea6783bf13d8)|![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/05d08622-e8b6-438e-9000-7088da6caac1)|
