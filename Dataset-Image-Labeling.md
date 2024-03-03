@@ -103,7 +103,7 @@ Average
 In situations like this don't even bother labeling sea conditions (seriously don't).
 Label sea conditions when an acceptable amount of water is visible, preferably around known common areas of action.
 
-| Label  Sea conditions ✅ | Label Sea conditions ❌ |
+| Label sea conditions ✅ | Label Sea conditions ❌ |
 | --- | --- |
 | ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/604202d5-e39c-4087-ae90-fb666688bf74) | ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/0465bd54-6e45-4442-84c3-d8db64a4ef39) |
 | ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/db145c90-9f7c-4d37-b466-cf3ad48136a3) | ![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/691e93ee-37da-4481-8591-ad5b9918e11c) |
@@ -127,10 +127,10 @@ For the accuracy of the model and to reduce false flags, incredibly light white 
 <details>
 <summary>Show Summary</summary>
 
-| Label Requirement Conditions | White capping |  | Use Label |
+| Label Requirement Conditions | White capping | --- | Use Label |
 | --- | --- | --- | --- |
-| Visible? | ✅ | ❌ |  | ❌ |
-| Visible? | ✅ | ✅ |  | ✅ |
+| Visible? | ✅ | ❌ | --- | ❌ |
+| Visible? | ✅ | ✅ | --- | ✅ |
 
 * Distinct wave seperation and/or white capping
 * Don't label for only waves without white capping
