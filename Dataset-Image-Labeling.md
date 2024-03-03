@@ -40,8 +40,7 @@ Whenever obscurities are found blocking vision of the camera or likewise on the 
 
 
 
-#### Level 3
-> Incredibly heavy or complete obstruction of vision
+#### Level 3 Intense/Complete obstruction of vision
 > Most cases should also be labeled as heavy fog when applicable. 
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/259ea9fe-c504-48d1-ae34-d0ece1e64f0c)
 >![image](https://github.com/TWLG/WebCoos-Camera-Features/assets/26467775/4a574abc-c6cf-4995-bc15-3d4de8f5d5d0)
