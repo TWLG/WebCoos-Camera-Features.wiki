@@ -1,5 +1,6 @@
 Welcome to the WebCoos-Camera-Features wiki!
 
+```mermaid
 graph TD;
     root["/"] --> pycache["__pycache__/"];
     root --> github[".github/"];
@@ -37,4 +38,4 @@ graph TD;
     root --> static["static/"];
     static --> styles["styles.css"];
     root --> tests["tests/"];
-    tests --> testflaskapp["test_flask_app.py"];
+    tests --> testflaskapp["test_flask_app.py"];```
